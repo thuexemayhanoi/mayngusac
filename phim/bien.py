@@ -100,8 +100,8 @@ def bien(VB):
     J = {'so': int(H['tap']), 'ten': H['ten'], 'vk': int(H.get('vk', H['tap'])), 'bia': H.get('bia', ''), 'biacanh': H.get('bia_canh'), 'biamau': H.get('bia_mau'), 'dur': round(t, 2), 'canh': C, 'loi': L, 'the': TH, 'sfx': SFX, 'nhac': NH, 'meta': H}
     return J
 KB, _, BIA = (D / 'kb.txt').read_text('utf8').partition('\n#! '); J = bien(KB)
-if not 151.5 <= J['dur'] <= 174 and len(J['loi']) > 20:  # Shorts dài 2:30–2:55: nới hoặc siết quãng nghỉ giữa các câu
-    THEM = max(-.12, min(.5, ((152.5 if J['dur'] < 151.5 else 173) - J['dur']) / len(J['loi']))); THIEU.clear(); J = bien(KB)
+if not 151.5 <= J['dur'] <= 174 and len(J['loi']) > 15:  # Shorts dài 2:30–2:55: nới hoặc siết quãng nghỉ giữa các câu
+    THEM = max(-.12, min(.7, ((152.5 if J['dur'] < 151.5 else 173) - J['dur']) / len(J['loi']))); THIEU.clear(); J = bien(KB)
 if BIA: q = THEM; THEM = 0.; J['canhbia'] = bien('# ' + BIA); THEM = q
 (D / 'phim.json').write_text(json.dumps(J, ensure_ascii=False), 'utf8')
 # soát mã: người nói, máy quay, đạo cụ… có thật trong cảnh không (bắt lỗi trước khi vẽ)
