@@ -1,2 +1,28 @@
 # mayngusac
 Viễn tưởng hài hước
+
+100 Shorts dọc (2:30–2:55): Thu Hà, những vũ khí khổng lồ và Thành phố Mây Ngũ Sắc.
+
+## Kế hoạch
+[Matrix 100 tập và tài sản](ke-hoach/Matrix%20100%20tap%20Thu%20Ha%20va%20thanh%20pho.xlsx), lập ngày 31/12/2026.
+
+| Loại | Tổng | Có sẵn | Nâng cấp | Làm mới |
+|---|---|---|---|---|
+| Nhân vật | 28 | 2 | 19 | 7 |
+| Quái | 77 | 0 | 22 | 55 |
+| Khung quái | 12 | 0 | 3 | 9 |
+| Vũ khí | 93 | 0 | 29 | 64 |
+| Thành phố | 47 | 0 | 17 | 30 |
+| Cảnh ngoài phố | 20 | 3 | 10 | 7 |
+| Đạo cụ | 73 | 11 | 23 | 39 |
+| Hiệu ứng | 63 | 4 | 14 | 45 |
+| Động tác | 71 | 15 | 22 | 34 |
+| Âm thanh | 30 | 7 | 9 | 14 |
+| Màn hình | 7 | 0 | 1 | 6 |
+| **TỔNG** | **521** | **42** | **169** | **310** |
+
+## Quy tắc
+- Vũ khí và nhân vật là thiết kế riêng, không dùng tên, nhân vật, logo hay tạo hình của hãng khác.
+- Không máu me, không cảnh nóng, không hướng dẫn chế tạo hay dùng vũ khí thật.
+- Không để kịch bản chi tiết, phim hoặc khóa chạy trong repo này khi repo còn ở chế độ công khai.
+- Mỗi tập đổi bối cảnh, đối thủ và kiểu cú lật để không lặp khuôn.
