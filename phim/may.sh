@@ -9,7 +9,7 @@ python3 phim/bien.py "$D" --nhap >> "$L" 2>&1 || die "kịch bản"; mkdir -p "$
 python3 -c "
 import json,os;L=json.load(open('$D/loi.json'));s=set();json.dump([l for l in L if not os.path.exists('$D/giong/'+l['id']+'.wav') and not (l['id'] in s or s.add(l['id']))],open('$D/giong/can.json','w'),ensure_ascii=False)"
 $VPY giong/doc.py doc "$D/giong/can.json" "$D/giong" > "$O/giong.txt" 2>> "$L" || die giọng
-python3 phim/bien.py "$D" > "$O/bien.txt" 2>> "$L" || die "ghép giọng"; say "$(cat "$O/bien.txt")"
+python3 phim/bien.py "$D" > "$O/bien.txt" 2>> "$L" || die "ghép giọng"; C=$(python3 phim/cham.py "$D" 2>> "$L") || die "chậm giọng"; [ -n "$C" ] && { say "$C"; python3 phim/bien.py "$D" > "$O/bien.txt" 2>> "$L" || die "ghép giọng"; }; say "$(cat "$O/bien.txt")"
 python3 phim/tron.py "$D" "$D/mix.wav" > "$O/tron.txt" 2>> "$L" || die trộn; say "$(cat "$O/tron.txt")"; cp "$D/phim.json" "$D/phu-de.srt" "$O/"; [ -f "$D/giong/loi-do.json" ] && cp "$D/giong/loi-do.json" "$O/"
 ICD=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json 2>/dev/null | head -1); [ -n "$ICD" ] && export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$ICD GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear; NA=${NA:-$(nproc)}; export LP_NUM_THREADS=1
 DUR=$(python3 -c "import json;print(json.load(open('$D/phim.json'))['dur'])"); FR=$(python3 -c "print(round($DUR*24))"); M=$(( (FR + 299) / 300 )); mkdir -p "$D/k"; cd "$K"
