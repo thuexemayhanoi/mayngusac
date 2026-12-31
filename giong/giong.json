@@ -53,6 +53,105 @@
    "nhanh": 1.0,
    "nhiet": 0.85,
    "mau": "Chị Bông ơi, sao con vịt lại nháy mắt? Nó muốn rẽ trái hả chị?"
+  },
+  {
+   "ma": "THA-005",
+   "vai": "Quái to",
+   "pha": {
+    "Adam": 0.6,
+    "Đức Trí": 0.4
+   },
+   "nhip": "Đức Trí",
+   "cao": 0.88,
+   "nhanh": 1.0,
+   "nhiet": 0.8,
+   "mau": "Phép thuật không khó. Khó nhất là nói câu xin phép."
+  },
+  {
+   "ma": "THA-006",
+   "vai": "Robot, máy móc",
+   "pha": {
+    "Xuân Vĩnh": 1.0
+   },
+   "nhip": "Xuân Vĩnh",
+   "cao": 1.0,
+   "nhanh": 1.04,
+   "nhiet": 0.5,
+   "mau": "Xin mời số tiếp theo. Quầy số hai. Xin cảm ơn quý khách."
+  },
+  {
+   "ma": "THA-007",
+   "vai": "Cụ trưởng phố",
+   "pha": {
+    "Đức Trí": 0.8,
+    "Thiền Tâm Đức": 0.2
+   },
+   "nhip": "Đức Trí",
+   "cao": 0.97,
+   "nhanh": 1.02,
+   "nhiet": 0.75,
+   "mau": "Ngày xưa ông cũng thế. Mà thôi, ngày xưa ông còn quậy hơn cơ."
+  },
+  {
+   "ma": "THA-008",
+   "vai": "Bác nông dân, bác thợ rèn",
+   "pha": {
+    "Thiện Minh": 1.0
+   },
+   "nhip": "Thiện Minh",
+   "cao": 1.0,
+   "nhanh": 1.1,
+   "nhiet": 0.8,
+   "mau": "Ơ, bố có làm gì đâu. Bố đang tập thể dục cho cái ghế sô pha đấy chứ."
+  },
+  {
+   "ma": "THA-009",
+   "vai": "Bạn trai lanh chanh, chú thợ máy",
+   "pha": {
+    "Hải Đăng": 1.0
+   },
+   "nhip": "Hải Đăng",
+   "cao": 1.27,
+   "nhanh": 1.2,
+   "nhiet": 0.9,
+   "mau": "Để tớ! Để tớ làm cho! Ơ, sao nó cháy rồi?"
+  },
+  {
+   "ma": "THA-010",
+   "vai": "Quái nhỏ, đồ vật biết nói",
+   "pha": {
+    "Thanh Bình": 1.0
+   },
+   "nhip": "Thanh Bình",
+   "cao": 0.94,
+   "nhanh": 0.98,
+   "nhiet": 0.85,
+   "mau": "Dạ, em xin lỗi đã làm phiền. Em chỉ là ma thôi ạ."
+  },
+  {
+   "ma": "THA-011",
+   "vai": "Quan tòa, người khó tính",
+   "pha": {
+    "Minh Triết": 1.0
+   },
+   "nhip": "Minh Triết",
+   "cao": 0.98,
+   "nhanh": 1.06,
+   "nhiet": 0.8,
+   "mau": "Việc này phải đúng quy trình. Quy trình nào thì tôi chưa nghĩ ra."
+  },
+  {
+   "ma": "THA-012",
+   "vai": "Quái con rụt rè",
+   "pha": {
+    "Thục Đoan": 0.6,
+    "Trúc Ly": 0.4
+   },
+   "nhip": "Thục Đoan",
+   "cao": 1.2,
+   "nhanh": 1.02,
+   "nhiet": 0.85,
+   "mau": "Chị ơi, chị nói khẽ thôi ạ. Em sợ tối lắm. Chị bật đèn lên đi."
   }
  ]
 }

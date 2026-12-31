@@ -3,7 +3,7 @@ import { V } from './nen.js';
 const C = {
   sang: { d: [.55, .85, .7], s: '#fff0d4', i: .95, h: '#dcecff', g: '#c0b0a0', hi: .85, f: '#cfe4f8', n: 26, x: 95 },
   trua: { d: [.3, 1, .6], s: '#fffaf0', i: 1.02, h: '#e4f2ff', g: '#b8b4a8', hi: .9, f: '#d8ecfa', n: 30, x: 110 },
-  chieu: { d: [-.8, .5, .6], s: '#ffc08a', i: 1.0, h: '#e8c0d8', g: '#a07a90', hi: .8, f: '#f0a890', n: 22, x: 85 },
+  chieu: { d: [-.45, .62, .85], s: '#ffc08a', i: 1.0, h: '#e8c0d8', g: '#a07a90', hi: .8, f: '#f0a890', n: 22, x: 85 },
   dem: { d: [.4, .8, .7], s: '#dcd8ff', i: .85, h: '#a0a8ec', g: '#8070a8', hi: .85, f: '#34408c', n: 16, x: 70 },
   bao: { d: [.3, .9, .6], s: '#dce4f4', i: .7, h: '#a0acc4', g: '#707488', hi: .75, f: '#7a869c', n: 14, x: 60 },
   bang: { d: [.4, .9, .6], s: '#ffffff', i: .9, h: '#dcf0ff', g: '#b8d0e8', hi: .85, f: '#dcf0fc', n: 20, x: 80 },
