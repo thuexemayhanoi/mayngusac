@@ -101,9 +101,25 @@ def bien(VB):
     return J
 KB, _, BIA = (D / 'kb.txt').read_text('utf8').partition('\n#! '); J = bien(KB)
 if not 151.5 <= J['dur'] <= 174 and len(J['loi']) > 20:  # Shorts dài 2:30–2:55: nới hoặc siết quãng nghỉ giữa các câu
-    THEM = max(-.12, min(.4, ((152.5 if J['dur'] < 151.5 else 173) - J['dur']) / len(J['loi']))); THIEU.clear(); J = bien(KB)
+    THEM = max(-.12, min(.5, ((152.5 if J['dur'] < 151.5 else 173) - J['dur']) / len(J['loi']))); THIEU.clear(); J = bien(KB)
 if BIA: q = THEM; THEM = 0.; J['canhbia'] = bien('# ' + BIA); THEM = q
 (D / 'phim.json').write_text(json.dumps(J, ensure_ascii=False), 'utf8')
+# soát mã: người nói, máy quay, đạo cụ… có thật trong cảnh không (bắt lỗi trước khi vẽ)
+MA = json.loads((Path(__file__).parent / 'ma.json').read_text('utf8')); LOIMA = []
+for c in J['canh']:
+    ten = f"cảnh {c['nen']} {c['t0']:.0f}s"; co = {n: min(m['t'] for m in v['moc'] if 'p' in m) if any('p' in m for m in v['moc']) else 9e9 for n, v in c['nv'].items()}
+    if c['nen'] not in MA['tp'] + MA['cn']: LOIMA.append(f"{ten}: không có bối cảnh")
+    for n, v in c['nv'].items():
+        k = v['moc'][0]['ng']; l = v['loai']; ok = re.fullmatch(r'dan\d+', l) or l in MA['nv'] if k == 'a' else l in MA['qu'] if k == 'q' else l in MA['dc'] or re.fullmatch(r'vk\d+', l)
+        if not ok: LOIMA.append(f'{ten}: {k} {l} không có trong kho')
+        if co[n] > 1e9: LOIMA.append(f'{ten}: {n} chưa có chỗ đứng')
+        LOIMA += [f"{ten}: động tác {m['act']} lạ" for m in v['moc'] if k == 'a' and m.get('act') and m['act'] not in MA['dt']]
+    LOIMA += [f"{ten}: hiệu ứng {f['k']} lạ" for f in c['fx'] if f['k'] not in MA['hu']]
+    for m in c['cam']:
+        if m['k'] in ('nhom', 'mat', 'can', 'vua', 'thap', 'cao'): LOIMA += [f"{ten}: máy quay tìm {x}" for x in m['a'] if x not in co or co[x] > m['t'] + .01]
+    LOIMA += [f"{ten}: người nói {l['noi']} không có ({l['chu'][:20]})" for l in J['loi'] if c['t0'] <= l['t'] < c['t1'] and l['noi'] and (l['noi'] not in co or co[l['noi']] > l['t'] + .01) and l['ai'] != 'KE']
+LOIMA += [f"tiếng {x['k']} lạ" for x in J['sfx'] if x['k'] not in MA['sd']] + [f"nhạc {x['k']} lạ" for x in J['nhac'] if x['k'] not in MA['nh']]
+if LOIMA: print('  ⚠ ' + '\n  ⚠ '.join(dict.fromkeys(LOIMA)))
 (D / 'loi.json').write_text(json.dumps([{'id': l['id'], 'giong': GIONG[l['ai']], 'chu': l['chu']} for l in J['loi']], ensure_ascii=False, indent=0), 'utf8')
 g = lambda s: f'{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(round(s % 1 * 1000)) % 1000:03d}'
 K = [(l['t'] + a, l['t'] + b, p) for l in J['loi'] for p, a, b in l['cum']]
