@@ -23,7 +23,7 @@ export async function tap(S, ma, q) {
       else if (o.ng === 'q') { o.g = T.o(g); o.h = QU[k](T, S); o.g.add(o.h); }
       else { o.g = T.o(g); o.h = /^vk\d/.test(k) ? VK[+k.slice(2)](T, S) : DC[k](T, S); o.g.add(o.h); }
       N.push(o); }
-    for (const f of c.fx) { const h = HU[f.k](T, S, { ...(f.c ? { c: f.c } : {}), ...(f.chu ? { chu: [f.chu.replace(/_/g, ' ')] } : {}) }), b = T.o(g); h.scale.multiplyScalar(f.p[3] ?? 1); h.position.multiplyScalar(f.p[3] ?? 1); b.add(h); b.position.set(f.p[0], f.p[1], f.p[2]); if (f.p[4]) b.rotation.y = f.p[4]; F.push([f, h, b, f.d ?? h.ky]); }
+    T.anNguoi = true; for (const f of c.fx) { const h = HU[f.k](T, S, { ...(f.c ? { c: f.c } : {}), ...(f.chu ? { chu: [f.chu.replace(/_/g, ' ')] } : {}) }), b = T.o(g); h.scale.multiplyScalar(f.p[3] ?? 1); h.position.multiplyScalar(f.p[3] ?? 1); b.add(h); b.position.set(f.p[0], f.p[1], f.p[2]); if (f.p[4]) b.rotation.y = f.p[4]; F.push([f, h, b, f.d ?? h.ky]); }
     return { g, N, F, c }; }
   const noi = t => { const l = J.loi.findLast(l => t >= l.t); return l && t < l.t + l.d ? [l.noi, l.mieng[Math.floor((t - l.t) * 24)] ?? 0, l] : [null, 0, l]; };
   function dien1(C, t) { const [ai, o_] = noi(t); for (const n of C.N) { const i = moc(n.L, t), m = n.L[i], dau = n.L.slice(0, i + 1).findLast(x => x.act), t0 = dau?.t ?? 0, u = t - t0; let act = dau?.act ?? 'dung'; n.g.visible = act !== 'xa' && t >= n.L[0].t - .3;

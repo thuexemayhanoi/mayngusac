@@ -114,7 +114,7 @@ for c in J['canh']:
         if not ok: LOIMA.append(f'{ten}: {k} {l} không có trong kho')
         if co[n] > 1e9: LOIMA.append(f'{ten}: {n} chưa có chỗ đứng')
         LOIMA += [f"{ten}: động tác {m['act']} lạ" for m in v['moc'] if k == 'a' and m.get('act') and m['act'] not in MA['dt']]
-    LOIMA += [f"{ten}: hiệu ứng {f['k']} lạ" for f in c['fx'] if f['k'] not in MA['hu']] + [f"{ten}: hiệu ứng {f['k']} có hình người mẫu, đừng dùng" for f in c['fx'] if f['k'] in 'suong bongtoi hutmau rungdat trongluc dongbang hoada phanthan lapghep voBang'.split()]
+    LOIMA += [f"{ten}: hiệu ứng {f['k']} lạ" for f in c['fx'] if f['k'] not in MA['hu']]
     for m in c['cam']:
         if m['k'] in ('nhom', 'mat', 'can', 'vua', 'thap', 'cao'): LOIMA += [f"{ten}: máy quay tìm {x}" for x in m['a'] if x not in co or co[x] > m['t'] + .01]
     LOIMA += [f"{ten}: người nói {l['noi']} không có ({l['chu'][:20]})" for l in J['loi'] if c['t0'] <= l['t'] < c['t1'] and l['noi'] and (l['noi'] not in co or co[l['noi']] > l['t'] + .01) and l['ai'] != 'KE']
