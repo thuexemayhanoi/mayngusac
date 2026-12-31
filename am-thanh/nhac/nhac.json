@@ -1,0 +1,137 @@
+{
+ "modau1": {
+  "nhom": "nh_modau",
+  "giay": 30.0,
+  "noi": 0.0461
+ },
+ "modau2": {
+  "nhom": "nh_modau",
+  "giay": 27.43,
+  "noi": 0.015
+ },
+ "modau3": {
+  "nhom": "nh_modau",
+  "giay": 32.54,
+  "noi": 0.0875
+ },
+ "modau4": {
+  "nhom": "nh_modau",
+  "giay": 29.09,
+  "noi": 0.0151
+ },
+ "phovui1": {
+  "nhom": "nh_vui",
+  "giay": 53.33,
+  "noi": 0.026
+ },
+ "phovui2": {
+  "nhom": "nh_vui",
+  "giay": 49.66,
+  "noi": 0.0169
+ },
+ "phovui3": {
+  "nhom": "nh_vui",
+  "giay": 60.0,
+  "noi": 0.0547
+ },
+ "rinh1": {
+  "nhom": "nh_ramlen",
+  "giay": 43.64,
+  "noi": 0.0414
+ },
+ "rinh2": {
+  "nhom": "nh_ramlen",
+  "giay": 50.53,
+  "noi": 0.0459
+ },
+ "leothang1": {
+  "nhom": "nh_leothang",
+  "giay": 30.48,
+  "noi": 0.0357
+ },
+ "leothang2": {
+  "nhom": "nh_leothang",
+  "giay": 28.66,
+  "noi": 0.014
+ },
+ "leothang3": {
+  "nhom": "nh_leothang",
+  "giay": 34.29,
+  "noi": 0.0237
+ },
+ "tran1": {
+  "nhom": "nh_tranhung",
+  "giay": 34.29,
+  "noi": 0.0548
+ },
+ "tran2": {
+  "nhom": "nh_tranhung",
+  "giay": 32.0,
+  "noi": 0.0117
+ },
+ "tran3": {
+  "nhom": "nh_tranhung",
+  "giay": 38.71,
+  "noi": 0.0582
+ },
+ "tran4": {
+  "nhom": "nh_tranhung",
+  "giay": 36.36,
+  "noi": 0.0462
+ },
+ "vutru1": {
+  "nhom": "nh_vutru",
+  "giay": 41.74,
+  "noi": 0.0047
+ },
+ "vutru2": {
+  "nhom": "nh_vutru",
+  "giay": 53.33,
+  "noi": 0.0152
+ },
+ "nguy1": {
+  "nhom": "nh_khungbo",
+  "giay": 36.92,
+  "noi": 0.0258
+ },
+ "nguy2": {
+  "nhom": "nh_khungbo",
+  "giay": 26.3,
+  "noi": 0.065
+ },
+ "lang1": {
+  "nhom": "nh_buon",
+  "giay": 58.18,
+  "noi": 0.0169
+ },
+ "lang2": {
+  "nhom": "nh_buon",
+  "giay": 53.33,
+  "noi": 0.0324
+ },
+ "ketam1": {
+  "nhom": "nh_ketam",
+  "giay": 36.92,
+  "noi": 0.0294
+ },
+ "ketam2": {
+  "nhom": "nh_ketam",
+  "giay": 43.64,
+  "noi": 0.0217
+ },
+ "ketam3": {
+  "nhom": "nh_ketam",
+  "giay": 31.48,
+  "noi": 0.0328
+ },
+ "trungthu": {
+  "nhom": "nh_trungthu",
+  "giay": 50.53,
+  "noi": 0.0676
+ },
+ "trumcuoi": {
+  "nhom": "nh_trum",
+  "giay": 40.0,
+  "noi": 0.1178
+ }
+}

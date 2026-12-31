@@ -21,6 +21,18 @@ Viễn tưởng hài hước
 | Màn hình | 7 | 0 | 1 | 6 |
 | **TỔNG** | **521** | **42** | **169** | **310** |
 
+## Kho tài sản
+Cả 521 món đã dựng xong ngày 31/12/2026. Hình: đã xem từng bảng (QA_PASS). Âm thanh: đã đo máy, chờ người nghe (OWNER_REVIEW).
+
+| Thư mục | Có gì |
+|---|---|
+| `kho/` | Nhân vật, quái, vũ khí, thành phố, cảnh, đạo cụ, hiệu ứng, động tác, màn hình |
+| `am-thanh/` | 27 bản nhạc và 103 tiếng động tự tổng hợp |
+| `giong/` | Giọng kể và 3 giọng phụ (VieNeu v3) |
+| `bang/` | Ảnh xem trước mọi món |
+| `thu/` | Mẫu ráp phim thử 27 giây |
+| `AGENTS.md` | Cách gọi từng món |
+
 ## Quy tắc
 - Vũ khí và nhân vật là thiết kế riêng, không dùng tên, nhân vật, logo hay tạo hình của hãng khác.
 - Không máu me, không cảnh nóng, không hướng dẫn chế tạo hay dùng vũ khí thật.

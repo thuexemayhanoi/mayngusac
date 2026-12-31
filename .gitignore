@@ -1,0 +1,6 @@
+# kịch bản, giọng, phim: không để ở repo công khai
+thu/loi.json
+thu/mieng.json
+*.wav
+*.mp4
+__pycache__/

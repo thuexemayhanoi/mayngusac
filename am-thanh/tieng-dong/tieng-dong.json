@@ -1,0 +1,620 @@
+{
+ "kiem-rut": {
+  "nhom": "sf_kiem",
+  "giay": 0.45,
+  "lap": false,
+  "rms_dB": -16.5
+ },
+ "kiem-chem": {
+  "nhom": "sf_kiem",
+  "giay": 0.32,
+  "lap": false,
+  "rms_dB": -17.6
+ },
+ "kiem-chemto": {
+  "nhom": "sf_kiem",
+  "giay": 0.6,
+  "lap": false,
+  "rms_dB": -16.1
+ },
+ "kiem-cham": {
+  "nhom": "sf_kiem",
+  "giay": 1.4,
+  "lap": false,
+  "rms_dB": -25.5
+ },
+ "kiem-ngan": {
+  "nhom": "sf_kiem",
+  "giay": 2.2,
+  "lap": false,
+  "rms_dB": -19.1
+ },
+ "bua-nen": {
+  "nhom": "sf_bua",
+  "giay": 1.8,
+  "lap": false,
+  "rms_dB": -18.7
+ },
+ "bua-trong": {
+  "nhom": "sf_bua",
+  "giay": 4.2,
+  "lap": false,
+  "rms_dB": -18.7
+ },
+ "bua-go": {
+  "nhom": "sf_bua",
+  "giay": 0.16,
+  "lap": false,
+  "rms_dB": -16.8
+ },
+ "bua-vung": {
+  "nhom": "sf_bua",
+  "giay": 0.75,
+  "lap": false,
+  "rms_dB": -13.6
+ },
+ "set-gan": {
+  "nhom": "sf_set",
+  "giay": 3.63,
+  "lap": false,
+  "rms_dB": -23.9
+ },
+ "set-xa": {
+  "nhom": "sf_set",
+  "giay": 3.6,
+  "lap": false,
+  "rms_dB": -18.0
+ },
+ "set-dien": {
+  "nhom": "sf_set",
+  "giay": 0.9,
+  "lap": false,
+  "rms_dB": -19.7
+ },
+ "ban-bup": {
+  "nhom": "sf_ban",
+  "giay": 0.11,
+  "lap": false,
+  "rms_dB": -13.0
+ },
+ "ban-phut": {
+  "nhom": "sf_ban",
+  "giay": 0.2,
+  "lap": false,
+  "rms_dB": -11.6
+ },
+ "ban-bom": {
+  "nhom": "sf_ban",
+  "giay": 0.5,
+  "lap": false,
+  "rms_dB": -13.7
+ },
+ "ban-phap": {
+  "nhom": "sf_ban",
+  "giay": 0.38,
+  "lap": false,
+  "rms_dB": -19.8
+ },
+ "ban-tach": {
+  "nhom": "sf_ban",
+  "giay": 0.07,
+  "lap": false,
+  "rms_dB": -17.3
+ },
+ "ban-lientuc": {
+  "nhom": "sf_ban",
+  "giay": 1.01,
+  "lap": false,
+  "rms_dB": -11.0
+ },
+ "no-may": {
+  "nhom": "sf_no",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -18.4
+ },
+ "no-to": {
+  "nhom": "sf_no",
+  "giay": 3.6,
+  "lap": false,
+  "rms_dB": -19.1
+ },
+ "no-nho": {
+  "nhom": "sf_no",
+  "giay": 0.4,
+  "lap": false,
+  "rms_dB": -17.5
+ },
+ "robot-buoc": {
+  "nhom": "sf_robot",
+  "giay": 0.36,
+  "lap": false,
+  "rms_dB": -16.9
+ },
+ "robot-quay": {
+  "nhom": "sf_robot",
+  "giay": 0.8,
+  "lap": false,
+  "rms_dB": -10.9
+ },
+ "robot-bip": {
+  "nhom": "sf_robot",
+  "giay": 0.42,
+  "lap": false,
+  "rms_dB": -5.3
+ },
+ "da-lan": {
+  "nhom": "sf_da",
+  "giay": 1.75,
+  "lap": false,
+  "rms_dB": -17.7
+ },
+ "da-vo": {
+  "nhom": "sf_da",
+  "giay": 1.49,
+  "lap": false,
+  "rms_dB": -17.6
+ },
+ "da-roi": {
+  "nhom": "sf_da",
+  "giay": 0.59,
+  "lap": false,
+  "rms_dB": -17.5
+ },
+ "da-nui": {
+  "nhom": "sf_da",
+  "giay": 3.8,
+  "lap": false,
+  "rms_dB": -17.8
+ },
+ "gio-nhe": {
+  "nhom": "sf_gio",
+  "giay": 8.0,
+  "lap": true,
+  "rms_dB": -22.9
+ },
+ "gio-manh": {
+  "nhom": "sf_gio",
+  "giay": 8.0,
+  "lap": true,
+  "rms_dB": -21.9
+ },
+ "gio-bao": {
+  "nhom": "sf_gio",
+  "giay": 8.0,
+  "lap": true,
+  "rms_dB": -20.1
+ },
+ "nuoc-tum": {
+  "nhom": "sf_nuoc",
+  "giay": 0.72,
+  "lap": false,
+  "rms_dB": -17.1
+ },
+ "nuoc-giot": {
+  "nhom": "sf_nuoc",
+  "giay": 0.14,
+  "lap": false,
+  "rms_dB": -13.1
+ },
+ "nuoc-song": {
+  "nhom": "sf_nuoc",
+  "giay": 8.5,
+  "lap": true,
+  "rms_dB": -22.9
+ },
+ "nuoc-bong": {
+  "nhom": "sf_nuoc",
+  "giay": 1.44,
+  "lap": false,
+  "rms_dB": -14.4
+ },
+ "lua-chay": {
+  "nhom": "sf_lua",
+  "giay": 6.0,
+  "lap": true,
+  "rms_dB": -29.5
+ },
+ "lua-phut": {
+  "nhom": "sf_lua",
+  "giay": 1.0,
+  "lap": false,
+  "rms_dB": -14.7
+ },
+ "phep-tung": {
+  "nhom": "sf_phep",
+  "giay": 2.71,
+  "lap": false,
+  "rms_dB": -19.9
+ },
+ "phep-hoi": {
+  "nhom": "sf_phep",
+  "giay": 2.83,
+  "lap": false,
+  "rms_dB": -18.4
+ },
+ "phep-bien": {
+  "nhom": "sf_phep",
+  "giay": 4.48,
+  "lap": false,
+  "rms_dB": -21.5
+ },
+ "phep-xau": {
+  "nhom": "sf_phep",
+  "giay": 2.7,
+  "lap": false,
+  "rms_dB": -18.4
+ },
+ "phep-khien": {
+  "nhom": "sf_phep",
+  "giay": 2.12,
+  "lap": false,
+  "rms_dB": -20.6
+ },
+ "phep-lap": {
+  "nhom": "sf_phep",
+  "giay": 1.52,
+  "lap": false,
+  "rms_dB": -15.5
+ },
+ "laser-piu": {
+  "nhom": "sf_laser",
+  "giay": 0.26,
+  "lap": false,
+  "rms_dB": -12.0
+ },
+ "laser-nang": {
+  "nhom": "sf_laser",
+  "giay": 1.68,
+  "lap": false,
+  "rms_dB": -18.5
+ },
+ "laser-plasma": {
+  "nhom": "sf_laser",
+  "giay": 3.9,
+  "lap": true,
+  "rms_dB": -18.1
+ },
+ "laser-vung": {
+  "nhom": "sf_laser",
+  "giay": 0.5,
+  "lap": false,
+  "rms_dB": -13.5
+ },
+ "haihuoc-boing": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.9,
+  "lap": false,
+  "rms_dB": -14.8
+ },
+ "haihuoc-boingcao": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.6,
+  "lap": false,
+  "rms_dB": -14.6
+ },
+ "haihuoc-xi": {
+  "nhom": "sf_haihuoc",
+  "giay": 1.3,
+  "lap": false,
+  "rms_dB": -16.2
+ },
+ "haihuoc-te": {
+  "nhom": "sf_haihuoc",
+  "giay": 1.97,
+  "lap": false,
+  "rms_dB": -15.9
+ },
+ "haihuoc-tada": {
+  "nhom": "sf_haihuoc",
+  "giay": 2.8,
+  "lap": false,
+  "rms_dB": -19.8
+ },
+ "haihuoc-truot": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.7,
+  "lap": false,
+  "rms_dB": -6.6
+ },
+ "haihuoc-treo": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.7,
+  "lap": false,
+  "rms_dB": -6.7
+ },
+ "haihuoc-coc": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.19,
+  "lap": false,
+  "rms_dB": -19.2
+ },
+ "haihuoc-rang": {
+  "nhom": "sf_haihuoc",
+  "giay": 1.0,
+  "lap": false,
+  "rms_dB": -17.0
+ },
+ "haihuoc-pop": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.06,
+  "lap": false,
+  "rms_dB": -10.2
+ },
+ "haihuoc-dap": {
+  "nhom": "sf_haihuoc",
+  "giay": 0.55,
+  "lap": false,
+  "rms_dB": -22.6
+ },
+ "haihuoc-dongho": {
+  "nhom": "sf_haihuoc",
+  "giay": 2.58,
+  "lap": false,
+  "rms_dB": -24.6
+ },
+ "nguoi-cuoi": {
+  "nhom": "sf_nguoi",
+  "giay": 1.15,
+  "lap": false,
+  "rms_dB": -17.4
+ },
+ "nguoi-cuoito": {
+  "nhom": "sf_nguoi",
+  "giay": 1.86,
+  "lap": false,
+  "rms_dB": -18.0
+ },
+ "nguoi-ngay": {
+  "nhom": "sf_nguoi",
+  "giay": 2.3,
+  "lap": false,
+  "rms_dB": -19.1
+ },
+ "nguoi-hatxi": {
+  "nhom": "sf_nguoi",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -22.2
+ },
+ "nguoi-nac": {
+  "nhom": "sf_nguoi",
+  "giay": 0.11,
+  "lap": false,
+  "rms_dB": -12.0
+ },
+ "nguoi-o": {
+  "nhom": "sf_nguoi",
+  "giay": 0.7,
+  "lap": false,
+  "rms_dB": -11.0
+ },
+ "nguoi-hot": {
+  "nhom": "sf_nguoi",
+  "giay": 0.55,
+  "lap": false,
+  "rms_dB": -12.1
+ },
+ "nguoi-phu": {
+  "nhom": "sf_nguoi",
+  "giay": 0.7,
+  "lap": false,
+  "rms_dB": -15.6
+ },
+ "dam-reo": {
+  "nhom": "sf_dam",
+  "giay": 3.33,
+  "lap": false,
+  "rms_dB": -19.2
+ },
+ "dam-o": {
+  "nhom": "sf_dam",
+  "giay": 2.47,
+  "lap": false,
+  "rms_dB": -16.9
+ },
+ "dam-chay": {
+  "nhom": "sf_dam",
+  "giay": 3.11,
+  "lap": false,
+  "rms_dB": -17.0
+ },
+ "thu-chim": {
+  "nhom": "sf_thu",
+  "giay": 1.19,
+  "lap": false,
+  "rms_dB": -11.6
+ },
+ "thu-ong": {
+  "nhom": "sf_thu",
+  "giay": 2.9,
+  "lap": true,
+  "rms_dB": -18.8
+ },
+ "thu-meo": {
+  "nhom": "sf_thu",
+  "giay": 0.75,
+  "lap": false,
+  "rms_dB": -13.6
+ },
+ "thu-vit": {
+  "nhom": "sf_thu",
+  "giay": 0.64,
+  "lap": false,
+  "rms_dB": -16.1
+ },
+ "thu-ngua": {
+  "nhom": "sf_thu",
+  "giay": 1.54,
+  "lap": false,
+  "rms_dB": -17.0
+ },
+ "thu-soi": {
+  "nhom": "sf_thu",
+  "giay": 3.3,
+  "lap": false,
+  "rms_dB": -14.9
+ },
+ "pho-ngay": {
+  "nhom": "sf_pho",
+  "giay": 12.1,
+  "lap": true,
+  "rms_dB": -24.5
+ },
+ "pho-dem": {
+  "nhom": "sf_pho",
+  "giay": 12.1,
+  "lap": true,
+  "rms_dB": -23.2
+ },
+ "pho-cho": {
+  "nhom": "sf_pho",
+  "giay": 10.1,
+  "lap": true,
+  "rms_dB": -22.8
+ },
+ "quai-da_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -19.3
+ },
+ "quai-da_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -15.9
+ },
+ "quai-may_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -18.0
+ },
+ "quai-may_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -12.3
+ },
+ "quai-robot_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -16.3
+ },
+ "quai-robot_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -13.2
+ },
+ "quai-contrung_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -16.8
+ },
+ "quai-contrung_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -14.3
+ },
+ "quai-chim_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -13.4
+ },
+ "quai-chim_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -13.1
+ },
+ "quai-bosat_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -18.7
+ },
+ "quai-bosat_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -15.6
+ },
+ "quai-bien_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -15.8
+ },
+ "quai-bien_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -12.2
+ },
+ "quai-nhay_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -16.1
+ },
+ "quai-nhay_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -10.5
+ },
+ "quai-nguyento_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -17.6
+ },
+ "quai-nguyento_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -14.8
+ },
+ "quai-bong_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -16.8
+ },
+ "quai-bong_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -15.0
+ },
+ "quai-thu_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -21.0
+ },
+ "quai-thu_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -18.0
+ },
+ "quai-dovat_doa": {
+  "nhom": "sf_quai",
+  "giay": 1.7,
+  "lap": false,
+  "rms_dB": -14.6
+ },
+ "quai-dovat_thua": {
+  "nhom": "sf_quai",
+  "giay": 0.92,
+  "lap": false,
+  "rms_dB": -9.6
+ }
+}
