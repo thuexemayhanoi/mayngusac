@@ -6,7 +6,7 @@ import { VK } from '../kho/vukhi.js'; import { QU } from '../kho/quai.js'; impor
 const BO = { ha: 'chinh', ha_nha: 'nha', ha_dong: 'dong', ha_le: 'le', ha_vutru: 'vutru', ha_bien: 'bien', ha_hopthe: 'hopthe' };
 const SUNG = new Set([3, 31, 32, 33, 34, 35, 36, 39, 44]), DEO = { 47: 1, 50: 1, 25: 1, 42: 1, 46: 1 };
 const TAY = { sung: { p: [0, -.1, .05], r: [2.75, 0, 0] }, vac: { p: [0, -.07, .02], r: [-1.1, 0, .25] }, mac: { p: [0, -.07, .025], r: [PI / 2, 0, 0] }, gio: { p: [0, -.09, 0], r: [PI * .96, 0, 0] }, dung: { p: [0, -.07, .045], r: [.25, 0, .3] } };
-const VUI = { vui: { cuoi: 1, cuoiM: 1 }, gian: { may: -.8, cuoiM: -.4, mo: .85 }, buon: { may: .8, cuoiM: -.7, mo: .6 }, so: { may: .8, mo: 1.25, cuoiM: -.5, nhuong: .5 }, soc: { mo: 1.25, nhuong: 1.1, ha: .6 }, tuoi: { cuoiM: .9, mo: 1.05 }, nguong: { may: .5, cuoiM: .4, nhinX: .8 }, met: { mo: .35, may: .5, cuoiM: -.4 } };
+const VUI = { vui: { cuoi: 1, cuoiM: 1 }, gian: { may: -.8, cuoiM: -.4, mo: .85 }, buon: { may: .8, cuoiM: -.7, mo: .6 }, so: { may: .8, mo: 1.25, cuoiM: -.5, nhuong: .5 }, soc: { mo: 1.25, nhuong: 1.1, ha: .6 }, tuoi: { cuoiM: .9, mo: 1.05 }, nguong: { may: .5, cuoiM: .4, nhinX: .8 }, nham: { mo: 0, may: .3, cuoiM: .1 }, met: { mo: .35, may: .5, cuoiM: -.4 } };
 export async function tap(S, ma, q) {
   const T = bo(S), M = manHinh(), J = await (await fetch(`./tap/${ma}/phim.json`)).json(); await document.fonts.load('800 60px BeVietnamPro', 'ạ');
   const V3 = (...a) => new THREE.Vector3(...a), bia = q.get('bia') === '1';
