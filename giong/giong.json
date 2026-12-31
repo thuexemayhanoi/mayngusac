@@ -1,0 +1,58 @@
+{
+ "ghi_chu": "Bộ giọng lấy từ repo bong theo lời chủ kênh 31/12/2026. Giọng AI dựng sẵn của VieNeu-TTS v3 Turbo (Apache-2.0), không nhân bản người thật. Đăng video phải ghi giọng AI.",
+ "chinh": "THA-001",
+ "giong": [
+  {
+   "ma": "THA-001",
+   "vai": "Thu Hà · người kể chính (Trúc Ly, cùng tốc độ với Bông)",
+   "pha": {
+    "Trúc Ly": 1.0
+   },
+   "nhip": "Trúc Ly",
+   "cao": 1.02,
+   "nhanh": 1.155,
+   "nhiet": 0.85,
+   "mau": "Cây búa này gọi được sét, nhưng chỉ khi chủ nó đang đói meo."
+  },
+  {
+   "ma": "THA-002",
+   "vai": "Cô bán bánh mì, cô hàng xóm",
+   "pha": {
+    "Ngọc Huyền": 0.6,
+    "Mai Anh": 0.4
+   },
+   "nhip": "Ngọc Huyền",
+   "cao": 1.0,
+   "nhanh": 1.05,
+   "nhiet": 0.75,
+   "mau": "Bông! Con vừa bấm bỏ qua đoạn bố đang nói đúng không? Ra đây mẹ hỏi nào."
+  },
+  {
+   "ma": "THA-003",
+   "vai": "Bà nội",
+   "pha": {
+    "Ngọc Linh": 0.8,
+    "Mai Anh": 0.2
+   },
+   "nhip": "Ngọc Linh",
+   "cao": 0.93,
+   "nhanh": 0.92,
+   "nhiet": 0.75,
+   "run": 1,
+   "mau": "Ông ấy bảo không cần quà, nghĩa là giày cỡ bốn mươi mốt. Bà dịch cho mà nghe."
+  },
+  {
+   "ma": "THA-004",
+   "vai": "Bé giỏi toán, trẻ con",
+   "pha": {
+    "Trúc Ly": 0.5,
+    "Ngọc Linh": 0.5
+   },
+   "nhip": "Trúc Ly",
+   "cao": 1.2,
+   "nhanh": 1.0,
+   "nhiet": 0.85,
+   "mau": "Chị Bông ơi, sao con vịt lại nháy mắt? Nó muốn rẽ trái hả chị?"
+  }
+ ]
+}
