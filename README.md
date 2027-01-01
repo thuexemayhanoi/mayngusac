@@ -33,6 +33,9 @@ Cả 521 món đã dựng xong ngày 31/12/2026. Hình: đã xem từng bảng (
 | `thu/` | Mẫu ráp phim thử 27 giây |
 | `AGENTS.md` | Cách gọi từng món |
 
+## Otto
+[`otto/`](otto/README.md) là bộ tài sản riêng cho loạt Short tiếng Anh của kênh WonderToon: thị trấn Wonky Bay, 100 nhân vật, 76 nơi quay, 200 món đồ, 52 hiệu ứng, 84 file âm thanh. Không dùng chung nhân vật với Thu Hà.
+
 ## Quy tắc
 - Vũ khí và nhân vật là thiết kế riêng, không dùng tên, nhân vật, logo hay tạo hình của hãng khác.
 - Không máu me, không cảnh nóng, không hướng dẫn chế tạo hay dùng vũ khí thật.

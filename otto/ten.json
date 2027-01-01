@@ -1,0 +1,1266 @@
+{
+ "noi": {
+  "qtruong": {
+   "vi": "Quảng trường tháp đồng hồ",
+   "en": "Clock Tower Square",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "phonha": {
+   "vi": "Phố nhà màu",
+   "en": "Crayon Street",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "hem": {
+   "vi": "Hẻm phơi đồ",
+   "en": "Laundry Alley",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "phodem": {
+   "vi": "Phố đêm đèn vàng",
+   "en": "Lamplight Street",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "ngatu": {
+   "vi": "Ngã tư đèn giao thông",
+   "en": "Blinker Crossing",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "bus": {
+   "vi": "Bến xe buýt",
+   "en": "Bus Stop Row",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "baido": {
+   "vi": "Bãi đỗ xe",
+   "en": "Tiny Car Park",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "cho": {
+   "vi": "Chợ trời",
+   "en": "Umbrella Market",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "congtruong": {
+   "vi": "Công trường sửa đường",
+   "en": "Roadworks Corner",
+   "khu": "Khu Xưởng",
+   "trong_nha": false
+  },
+  "mainha": {
+   "vi": "Mái nhà ban đêm",
+   "en": "Rooftops at Night",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "bencang": {
+   "vi": "Bến cảng",
+   "en": "Crooked Harbor",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "haidang": {
+   "vi": "Ngọn hải đăng",
+   "en": "Beacon Point",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "baibien": {
+   "vi": "Bãi biển",
+   "en": "Sock Beach",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "kenh": {
+   "vi": "Con kênh thuyền",
+   "en": "Teacup Canal",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "cau": {
+   "vi": "Cây cầu lớn",
+   "en": "Trembling Bridge",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "daocat": {
+   "vi": "Đảo cát một cây dừa",
+   "en": "One-Palm Island",
+   "khu": "Bến Cảng",
+   "trong_nha": false
+  },
+  "deo": {
+   "vi": "Đường đèo",
+   "en": "Hairpin Hill",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "cauvong": {
+   "vi": "Đồi cầu vồng",
+   "en": "Rainbow Hill",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "nuituyet": {
+   "vi": "Đỉnh núi tuyết",
+   "en": "Mount Mitten",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "photuyet": {
+   "vi": "Phố tuyết",
+   "en": "Snowed-In Street",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "camtrai": {
+   "vi": "Trại bên hồ",
+   "en": "Campfire Lake",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "rung": {
+   "vi": "Khoảng rừng trống",
+   "en": "Button Woods",
+   "khu": "Sườn Đồi",
+   "trong_nha": false
+  },
+  "congvien": {
+   "vi": "Công viên hồ vịt",
+   "en": "Duckpond Park",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "dongcuu": {
+   "vi": "Đồng cừu",
+   "en": "Woolly Meadow",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "vuon": {
+   "vi": "Vườn rau sau nhà",
+   "en": "Backyard Patch",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "nongtrai": {
+   "vi": "Nông trại nhà đỏ",
+   "en": "Furrow Farm",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "song": {
+   "vi": "Bờ sông cối xay",
+   "en": "Millwheel River",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "santruong": {
+   "vi": "Sân trường",
+   "en": "Schoolyard",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": false
+  },
+  "sandua": {
+   "vi": "Đường chạy sân vận động",
+   "en": "Wonky Stadium",
+   "khu": "Khu Xưởng",
+   "trong_nha": false
+  },
+  "sanbay": {
+   "vi": "Sân bay nhỏ",
+   "en": "Windsock Airfield",
+   "khu": "Khu Xưởng",
+   "trong_nha": false
+  },
+  "nhaga": {
+   "vi": "Sân ga",
+   "en": "Chuff Station",
+   "khu": "Khu Xưởng",
+   "trong_nha": false
+  },
+  "hoicho": {
+   "vi": "Hội chợ đu quay",
+   "en": "Whirly Fair",
+   "khu": "Đồng Cỏ",
+   "trong_nha": false
+  },
+  "sanotto": {
+   "vi": "Sân nhà Otto",
+   "en": "Otto's Front Yard",
+   "khu": "Khu Xưởng",
+   "trong_nha": false
+  },
+  "nuilua": {
+   "vi": "Đảo núi lửa",
+   "en": "Grumble Island",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": false
+  },
+  "trenmay": {
+   "vi": "Trên những đám mây",
+   "en": "Cloud Deck",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": false
+  },
+  "mattrang": {
+   "vi": "Mặt trăng",
+   "en": "The Moon",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": false
+  },
+  "vutru": {
+   "vi": "Khoảng không đầy sao",
+   "en": "Star Lane",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": false
+  },
+  "xuong": {
+   "vi": "Xưởng của Otto",
+   "en": "Otto's Workshop",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "garage": {
+   "vi": "Gara ô tô",
+   "en": "Rusty Garage",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "kho": {
+   "vi": "Nhà kho hàng",
+   "en": "Big Box Depot",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "sankhau": {
+   "vi": "Sân khấu nhà hát",
+   "en": "Velvet Theatre",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "pkhach": {
+   "vi": "Phòng khách",
+   "en": "Cozy Living Room",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "bep": {
+   "vi": "Nhà bếp",
+   "en": "Checkered Kitchen",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "pngu": {
+   "vi": "Phòng ngủ",
+   "en": "Blue Bedroom",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "ptam": {
+   "vi": "Phòng tắm",
+   "en": "Bubble Bathroom",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "cauthang": {
+   "vi": "Sảnh cầu thang",
+   "en": "Long Stair Hall",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "gacmai": {
+   "vi": "Gác mái",
+   "en": "Dusty Attic",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "vphong": {
+   "vi": "Văn phòng mở",
+   "en": "Beige Office",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "phop": {
+   "vi": "Phòng họp",
+   "en": "Meeting Room B",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "thangmay": {
+   "vi": "Sảnh thang máy",
+   "en": "Marble Lobby",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "buudien": {
+   "vi": "Bưu điện",
+   "en": "Post Office",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "thuvien": {
+   "vi": "Thư viện",
+   "en": "Hush Library",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "thitruong": {
+   "vi": "Phòng thị trưởng",
+   "en": "Mayor's Office",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "thatlac": {
+   "vi": "Quầy đồ thất lạc",
+   "en": "Lost and Found",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "ykhoa": {
+   "vi": "Phòng khám",
+   "en": "Hiccup Clinic",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "lophoc": {
+   "vi": "Lớp học",
+   "en": "Classroom 3",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "tiembanh": {
+   "vi": "Tiệm bánh",
+   "en": "Crumb's Bakery",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "cafe": {
+   "vi": "Quán cà phê",
+   "en": "Snooze Café",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "pizza": {
+   "vi": "Tiệm pizza lò gạch",
+   "en": "Nonna's Oven",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "kem": {
+   "vi": "Tiệm kem",
+   "en": "Scoop Parlor",
+   "khu": "Bến Cảng",
+   "trong_nha": true
+  },
+  "giatla": {
+   "vi": "Tiệm giặt",
+   "en": "Suds Laundromat",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "toc": {
+   "vi": "Tiệm hớt tóc",
+   "en": "Snip's Barbershop",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "dongho": {
+   "vi": "Tiệm đồng hồ",
+   "en": "Tock's Clock Shop",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "sieuthi": {
+   "vi": "Siêu thị",
+   "en": "Everything Mart",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "gym": {
+   "vi": "Phòng tập",
+   "en": "Sweat Shed",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "phongthu": {
+   "vi": "Phòng thu âm",
+   "en": "Static Studio",
+   "khu": "Khu Xưởng",
+   "trong_nha": true
+  },
+  "baotang": {
+   "vi": "Bảo tàng tranh",
+   "en": "Velvet Gallery",
+   "khu": "Phố Trung Tâm",
+   "trong_nha": true
+  },
+  "khituong": {
+   "vi": "Trạm khí tượng",
+   "en": "Gale's Weather Station",
+   "khu": "Sườn Đồi",
+   "trong_nha": true
+  },
+  "thienvan": {
+   "vi": "Đài thiên văn",
+   "en": "Nova Observatory",
+   "khu": "Sườn Đồi",
+   "trong_nha": true
+  },
+  "nhakinh": {
+   "vi": "Nhà kính",
+   "en": "Moss Greenhouse",
+   "khu": "Đồng Cỏ",
+   "trong_nha": true
+  },
+  "toatau": {
+   "vi": "Trong toa tàu",
+   "en": "Inside the Paper Train",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  },
+  "tauvutru": {
+   "vi": "Trong tàu vũ trụ",
+   "en": "Alien Cockpit",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  },
+  "snack": {
+   "vi": "Thành phố trong máy bán hàng",
+   "en": "Snack City",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  },
+  "tat": {
+   "vi": "Vương quốc tất",
+   "en": "Sock Kingdom",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  },
+  "giacmo": {
+   "vi": "Thế giới giấc mơ",
+   "en": "Dreamland",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  },
+  "trongtrung": {
+   "vi": "Căn bếp trong quả trứng",
+   "en": "Egg Kitchen",
+   "khu": "Ngoài thị trấn",
+   "trong_nha": true
+  }
+ },
+ "nhan_vat": {
+  "otto": {
+   "ten": "Otto",
+   "vai": "Thợ sửa vặt, nhân vật chính",
+   "loai": "Chính"
+  },
+  "gulp": {
+   "ten": "Gulp",
+   "vai": "Bồ nông bạn của Otto, cất đồ trong túi mỏ",
+   "loai": "Chính"
+  },
+  "mayor": {
+   "ten": "Mayor Pompadour",
+   "vai": "Bà thị trưởng tóc tháp",
+   "loai": "Dân phố"
+  },
+  "crumb": {
+   "ten": "Mr. Crumb",
+   "vai": "Ông thợ bánh",
+   "loai": "Dân phố"
+  },
+  "penny": {
+   "ten": "Penny Post",
+   "vai": "Cô đưa thư",
+   "loai": "Dân phố"
+  },
+  "hush": {
+   "ten": "Ms. Hush",
+   "vai": "Cô thủ thư",
+   "loai": "Dân phố"
+  },
+  "tock": {
+   "ten": "Old Tock",
+   "vai": "Cụ thợ đồng hồ",
+   "loai": "Dân phố"
+  },
+  "gale": {
+   "ten": "Gale Forecast",
+   "vai": "Cô dự báo thời tiết",
+   "loai": "Dân phố"
+  },
+  "dottie": {
+   "ten": "Big Dottie",
+   "vai": "Bác tài xe buýt",
+   "loai": "Dân phố"
+  },
+  "quill": {
+   "ten": "Mr. Quill",
+   "vai": "Thầy giáo",
+   "loai": "Dân phố"
+  },
+  "snip": {
+   "ten": "Snip Sanders",
+   "vai": "Thợ hớt tóc",
+   "loai": "Dân phố"
+  },
+  "nonna": {
+   "ten": "Nonna Dough",
+   "vai": "Bà chủ tiệm pizza",
+   "loai": "Dân phố"
+  },
+  "sunny": {
+   "ten": "Sunny Scoop",
+   "vai": "Cô bán kem",
+   "loai": "Dân phố"
+  },
+  "stapleton": {
+   "ten": "Mr. Stapleton",
+   "vai": "Sếp văn phòng",
+   "loai": "Dân phố"
+  },
+  "fern": {
+   "ten": "Fern",
+   "vai": "Nhân viên văn phòng",
+   "loai": "Dân phố"
+  },
+  "milo": {
+   "ten": "Milo",
+   "vai": "Thực tập sinh",
+   "loai": "Dân phố"
+  },
+  "pixel": {
+   "ten": "Pixel",
+   "vai": "Cô bé mê máy móc",
+   "loai": "Dân phố"
+  },
+  "barnacle": {
+   "ten": "Captain Barnacle",
+   "vai": "Thuyền trưởng già",
+   "loai": "Dân phố"
+  },
+  "bess": {
+   "ten": "Beacon Bess",
+   "vai": "Bà giữ hải đăng",
+   "loai": "Dân phố"
+  },
+  "nova": {
+   "ten": "Professor Nova",
+   "vai": "Nhà thiên văn",
+   "loai": "Dân phố"
+  },
+  "dabs": {
+   "ten": "Dabs",
+   "vai": "Họa sĩ",
+   "loai": "Dân phố"
+  },
+  "riff": {
+   "ten": "Riff",
+   "vai": "Tay đàn rock",
+   "loai": "Dân phố"
+  },
+  "vibrato": {
+   "ten": "Madame Vibrato",
+   "vai": "Ca sĩ opera",
+   "loai": "Dân phố"
+  },
+  "chuff": {
+   "ten": "Conductor Chuff",
+   "vai": "Trưởng tàu",
+   "loai": "Dân phố"
+  },
+  "parasol": {
+   "ten": "Lady Parasol",
+   "vai": "Quý bà du lịch",
+   "loai": "Dân phố"
+  },
+  "furrow": {
+   "ten": "Farmer Furrow",
+   "vai": "Bác nông dân",
+   "loai": "Dân phố"
+  },
+  "woolma": {
+   "ten": "Woolma",
+   "vai": "Cô chăn cừu",
+   "loai": "Dân phố"
+  },
+  "moss": {
+   "ten": "Mr. Moss",
+   "vai": "Ông làm vườn",
+   "loai": "Dân phố"
+  },
+  "coach": {
+   "ten": "Coach Squat",
+   "vai": "Huấn luyện viên",
+   "loai": "Dân phố"
+  },
+  "hiccup": {
+   "ten": "Doctor Hiccup",
+   "vai": "Bác sĩ hay nấc",
+   "loai": "Dân phố"
+  },
+  "whistle": {
+   "ten": "Officer Whistle",
+   "vai": "Cảnh sát giao thông",
+   "loai": "Dân phố"
+  },
+  "hydrant": {
+   "ten": "Chief Hydrant",
+   "vai": "Đội trưởng cứu hỏa",
+   "loai": "Dân phố"
+  },
+  "flash": {
+   "ten": "Flash",
+   "vai": "Thợ chụp ảnh",
+   "loai": "Dân phố"
+  },
+  "whirly": {
+   "ten": "Mr. Whirly",
+   "vai": "Chủ hội chợ",
+   "loai": "Dân phố"
+  },
+  "suds": {
+   "ten": "Suds McFold",
+   "vai": "Bà chủ tiệm giặt",
+   "loai": "Dân phố"
+  },
+  "mislaid": {
+   "ten": "Mr. Mislaid",
+   "vai": "Người giữ đồ thất lạc",
+   "loai": "Dân phố"
+  },
+  "grumbleton": {
+   "ten": "Mr. Grumbleton",
+   "vai": "Ông hàng xóm cau có",
+   "loai": "Dân phố"
+  },
+  "zipzap": {
+   "ten": "Zip and Zap",
+   "vai": "Hai anh em sinh đôi",
+   "loai": "Dân phố"
+  },
+  "dot": {
+   "ten": "Dot",
+   "vai": "Cô bé hay hỏi vì sao",
+   "loai": "Dân phố"
+  },
+  "purl": {
+   "ten": "Granny Purl",
+   "vai": "Bà cụ đan len",
+   "loai": "Dân phố"
+  },
+  "kai": {
+   "ten": "Kickflip Kai",
+   "vai": "Cậu trượt ván",
+   "loai": "Dân phố"
+  },
+  "dash": {
+   "ten": "Dash",
+   "vai": "Anh giao hàng",
+   "loai": "Dân phố"
+  },
+  "brenda": {
+   "ten": "Bricks Brenda",
+   "vai": "Chị thợ xây",
+   "loai": "Dân phố"
+  },
+  "ace": {
+   "ten": "Ace Loop",
+   "vai": "Phi công",
+   "loai": "Dân phố"
+  },
+  "maple": {
+   "ten": "Scout Maple",
+   "vai": "Hướng đạo sinh",
+   "loai": "Dân phố"
+  },
+  "static": {
+   "ten": "DJ Static",
+   "vai": "Người dẫn đài phát thanh",
+   "loai": "Dân phố"
+  },
+  "velvet": {
+   "ten": "Ms. Velvet",
+   "vai": "Hướng dẫn viên bảo tàng",
+   "loai": "Dân phố"
+  },
+  "yawnsworth": {
+   "ten": "Mr. Yawnsworth",
+   "vai": "Ông mộng du",
+   "loai": "Dân phố"
+  },
+  "glitch": {
+   "ten": "Glitch",
+   "vai": "Cậu nghiện máy tính",
+   "loai": "Dân phố"
+  },
+  "shopkeep": {
+   "ten": "Mrs. Barcode",
+   "vai": "Cô thu ngân siêu thị",
+   "loai": "Dân phố"
+  },
+  "zorbl": {
+   "ten": "Zorbl",
+   "vai": "Thợ máy ngoài hành tinh",
+   "loai": "Sinh vật lạ"
+  },
+  "blorpa": {
+   "ten": "Blorpa",
+   "vai": "Bà ngoài hành tinh",
+   "loai": "Sinh vật lạ"
+  },
+  "luna": {
+   "ten": "Luna",
+   "vai": "Mặt Trăng",
+   "loai": "Thiên nhiên"
+  },
+  "sol": {
+   "ten": "Sol",
+   "vai": "Mặt Trời",
+   "loai": "Thiên nhiên"
+  },
+  "nimbus": {
+   "ten": "Nimbus",
+   "vai": "Đám mây con",
+   "loai": "Thiên nhiên"
+  },
+  "boomer": {
+   "ten": "Boomer",
+   "vai": "Mây sấm",
+   "loai": "Thiên nhiên"
+  },
+  "volcano": {
+   "ten": "Mount Grumpy",
+   "vai": "Núi lửa cáu kỉnh",
+   "loai": "Thiên nhiên"
+  },
+  "chillbert": {
+   "ten": "Chillbert",
+   "vai": "Người tuyết lịch sự",
+   "loai": "Thiên nhiên"
+  },
+  "growl": {
+   "ten": "Rumble",
+   "vai": "Tiếng bụng réo",
+   "loai": "Sinh vật lạ"
+  },
+  "monday": {
+   "ten": "Monday",
+   "vai": "Thứ Hai",
+   "loai": "Sinh vật lạ"
+  },
+  "argyle": {
+   "ten": "King Argyle",
+   "vai": "Vua tất",
+   "loai": "Sinh vật lạ"
+  },
+  "yolko": {
+   "ten": "Chef Yolko",
+   "vai": "Đầu bếp trứng",
+   "loai": "Sinh vật lạ"
+  },
+  "chipguard": {
+   "ten": "Sergeant Crisp",
+   "vai": "Lính gác khoai tây lát",
+   "loai": "Sinh vật lạ"
+  },
+  "wifi": {
+   "ten": "Wi-Fi",
+   "vai": "Cún sóng Wi-Fi",
+   "loai": "Sinh vật lạ"
+  },
+  "dusty": {
+   "ten": "Dusty",
+   "vai": "Robot hút bụi",
+   "loai": "Đồ vật sống"
+  },
+  "buzzby": {
+   "ten": "Buzzby",
+   "vai": "Máy bay con bốn cánh",
+   "loai": "Đồ vật sống"
+  },
+  "jam": {
+   "ten": "Jam",
+   "vai": "Máy in háu ăn",
+   "loai": "Đồ vật sống"
+  },
+  "leafy": {
+   "ten": "Director Leafy",
+   "vai": "Chậu cây giám đốc",
+   "loai": "Đồ vật sống"
+  },
+  "brrring": {
+   "ten": "Brrring",
+   "vai": "Đồng hồ báo thức",
+   "loai": "Đồ vật sống"
+  },
+  "bronze": {
+   "ten": "General Bronze",
+   "vai": "Bức tượng",
+   "loai": "Đồ vật sống"
+  },
+  "sheep": {
+   "ten": "Sheep 42",
+   "vai": "Cừu số 42",
+   "loai": "Con vật"
+  },
+  "penguin": {
+   "ten": "The Penguins",
+   "vai": "Ba chim cánh cụt",
+   "loai": "Con vật"
+  },
+  "seagull": {
+   "ten": "Steve",
+   "vai": "Hải âu Steve",
+   "loai": "Con vật"
+  },
+  "ottohomqua": {
+   "ten": "Yesterday Otto",
+   "vai": "Otto của hôm qua",
+   "loai": "Bản sao"
+  },
+  "bongotto": {
+   "ten": "Shadow Otto",
+   "vai": "Cái bóng của Otto",
+   "loai": "Bản sao"
+  },
+  "guongotto": {
+   "ten": "Mirror Otto",
+   "vai": "Ảnh trong gương",
+   "loai": "Bản sao"
+  }
+ },
+ "do_hong": {
+  "h001": "Xe hơi nhút nhát",
+  "h002": "Lốp xe tự hào",
+  "h003": "Máy định vị ham chơi",
+  "h004": "Xe hơi đi giày",
+  "h005": "Trạm chờ có bánh xe",
+  "h006": "Cây cầu sợ độ cao",
+  "h007": "Mây con có dây dắt",
+  "h008": "Xe len tí hon",
+  "h009": "Đèn giao thông đỏ mặt",
+  "h010": "Tàu hỏa hạc giấy",
+  "h011": "Cánh cửa hay kể chuyện",
+  "h012": "Máng trượt từ mái dột",
+  "h013": "Cầu thang lò xo",
+  "h014": "Bức tường bánh kếp",
+  "h015": "Ngôi nhà đi tất",
+  "h016": "Sàn nhà đi giày nhảy",
+  "h017": "Vòi nước ném bóng",
+  "h018": "Rừng hàng rào",
+  "h019": "Ngôi nhà quả chuông",
+  "h020": "Căn phòng nghiêng",
+  "h021": "Phích cắm của mưa",
+  "h022": "Hành lang gió",
+  "h023": "Mặt trời che dù",
+  "h024": "Bông tuyết mặc áo len",
+  "h025": "Cầu vồng phai màu",
+  "h026": "Mây sấm có núm vặn",
+  "h027": "Chồng sương đã gấp",
+  "h028": "Cỗ máy dự báo",
+  "h029": "Hộp đựng mùa đông",
+  "h030": "Bóng đèn mặt trăng",
+  "h031": "Đồng hồ nghiện cà phê",
+  "h032": "Cái tủ nhốt thứ Hai",
+  "h033": "Vạch múi giờ",
+  "h034": "Vali của đồng hồ báo thức",
+  "h035": "Một phút tóc dài",
+  "h036": "Cuốn sách trễ 40 năm",
+  "h037": "Cuốn lịch gấp",
+  "h038": "Tháp đồng hồ hộp nhạc",
+  "h039": "Cánh cửa hôm qua",
+  "h040": "Đồng hồ mặt trời sân trường",
+  "h041": "Máy nướng bánh xúc động",
+  "h042": "Nồi súp có hội hâm mộ",
+  "h043": "Tủ lạnh hát opera",
+  "h044": "Ổ bánh mì xuyên mái",
+  "h045": "Mì Ý tóc dài",
+  "h046": "Quả trứng có cửa",
+  "h047": "Pizza bằng quảng trường",
+  "h048": "Cây kem mặc áo khoác",
+  "h049": "Ly trà cơ bắp",
+  "h050": "Cây bánh quy",
+  "h051": "Máy in đói bụng",
+  "h052": "Phòng họp tí hon",
+  "h053": "Ghế xoay ngựa gỗ",
+  "h054": "Đàn thư bay",
+  "h055": "Máy bán hàng có cư dân",
+  "h056": "Danh sách việc buộc diều",
+  "h057": "Thang máy cánh buồm",
+  "h058": "Chậu cây giám đốc",
+  "h059": "Dàn máy pha cà phê",
+  "h060": "Biển hiệu mất chữ",
+  "h061": "Điện thoại nằm giường",
+  "h062": "Dây dắt Wi-Fi",
+  "h063": "Đàn remote",
+  "h064": "Máy tính quàng khăn",
+  "h065": "Bức tranh của robot",
+  "h066": "Loa gắn kèn tai",
+  "h067": "Drone đội mũ bay",
+  "h068": "Cánh cửa ra câu đố",
+  "h069": "Kính lúp khổng lồ",
+  "h070": "Vòng chờ tải một bánh",
+  "h071": "Máy chấm công của cừu",
+  "h072": "Dàn thu tiếng ngáy",
+  "h073": "Giường tàu lượn",
+  "h074": "Máy phát điện nấc cụt",
+  "h075": "Gối khinh khí cầu",
+  "h076": "Vô lăng hắt hơi",
+  "h077": "Cái bóng phơi trên dây",
+  "h078": "Cổng vào vương quốc tất",
+  "h079": "Chiếc gương trễ giờ",
+  "h080": "Cái hộp của tiếng réo",
+  "h081": "Ghế công viên buồn",
+  "h082": "Bệ tượng bỏ trống",
+  "h083": "Ổ gà ứng cử viên",
+  "h084": "Kệ sách ồn ào",
+  "h085": "Dây chắn hàng nhảy múa",
+  "h086": "Cặp đèn đường yêu nhau",
+  "h087": "Đài phun nước biết cười",
+  "h088": "Bãi cỏ cuộn",
+  "h089": "Vòng đu quay bỏ trốn",
+  "h090": "Bản đồ thị trấn khổng lồ",
+  "h091": "Sao băng mắc kẹt",
+  "h092": "Lát dưa leo cho núi lửa",
+  "h093": "Tờ rơi tìm hành tinh",
+  "h094": "Dây kéo thủy triều",
+  "h095": "Cây dính đồ",
+  "h096": "Cầu trượt trên núi",
+  "h097": "Túi lưới đầy sao",
+  "h098": "Biển quay đầu cho sông",
+  "h099": "Nửa mặt trăng thất lạc",
+  "h100": "Đĩa bay vá băng keo"
+ },
+ "mon_cuu": {
+  "c001": "Công tắc đèn sân khấu",
+  "c002": "Cuốn sổ góp ý",
+  "c003": "La bàn",
+  "c004": "Dải băng đích",
+  "c005": "Bảng giờ chạy",
+  "c006": "Bịt mắt ngủ",
+  "c007": "Chiếc ô",
+  "c008": "Khăn ấm",
+  "c009": "Kính râm",
+  "c010": "Kẹp giấy",
+  "c011": "Can dầu",
+  "c012": "Vịt cao su",
+  "c013": "Thảm chùi chân",
+  "c014": "Chai siro",
+  "c015": "Thảm chống trượt",
+  "c016": "Máy đếm nhịp",
+  "c017": "Xô nhựa",
+  "c018": "Cuộn len",
+  "c019": "Mũ len khổng lồ",
+  "c020": "Cái chặn cửa",
+  "c021": "Cái phễu",
+  "c022": "Quạt giấy",
+  "c023": "Đèn pin",
+  "c024": "Kim đan",
+  "c025": "Bảng pha màu",
+  "c026": "Loa cầm tay",
+  "c027": "Kẹp phơi đồ",
+  "c028": "Tờ lịch",
+  "c029": "Hóa đơn",
+  "c030": "Núm chỉnh độ sáng",
+  "c031": "Túi trà hoa cúc",
+  "c032": "Chìa khóa tủ",
+  "c033": "Cọc lều",
+  "c034": "Kèn trumpet",
+  "c035": "Lọ thủy tinh",
+  "c036": "Con dấu ngày",
+  "c037": "Nến sinh nhật",
+  "c038": "Tượng vũ công",
+  "c039": "Chiếc ủng bỏ quên",
+  "c040": "Ghế xếp",
+  "c041": "Hũ bơ",
+  "c042": "Túi chườm nóng",
+  "c043": "Chụp tai giữ ấm",
+  "c044": "Cây cán bột",
+  "c045": "Dây buộc tóc",
+  "c046": "Chuông bàn",
+  "c047": "Khăn ăn",
+  "c048": "Đèn sưởi",
+  "c049": "Viên đường",
+  "c050": "Ly sữa",
+  "c051": "Cái dập ghim",
+  "c052": "Cái đón gót giày",
+  "c053": "Cục chặn giấy",
+  "c054": "Con tem",
+  "c055": "Đồng xu",
+  "c056": "Bút gạch việc",
+  "c057": "Móc khóa mỏ neo",
+  "c058": "Bình tưới",
+  "c059": "Bánh donut",
+  "c060": "Chữ E dự phòng",
+  "c061": "Đồ chơi chút chít",
+  "c062": "Gói bánh thưởng",
+  "c063": "Chiếc remote gốc",
+  "c064": "Khay đá viên",
+  "c065": "Miếng bọt biển",
+  "c066": "Bông gòn",
+  "c067": "Mẩu bánh mì",
+  "c068": "Sách giải đố",
+  "c069": "Nắp ống kính",
+  "c070": "Thanh tiến trình",
+  "c071": "Gậy chăn cừu",
+  "c072": "Gối lông vũ",
+  "c073": "Đèn ngủ",
+  "c074": "Quả chanh",
+  "c075": "Mũ ngủ",
+  "c076": "Hộp khăn giấy",
+  "c077": "Thước dây",
+  "c078": "Chiếc tất lẻ",
+  "c079": "Đồng hồ đeo tay",
+  "c080": "Bánh kẹp",
+  "c081": "Gối tựa",
+  "c082": "Gương cầm tay",
+  "c083": "Búa gỗ",
+  "c084": "Thẻ đánh dấu",
+  "c085": "Cái maraca",
+  "c086": "Nơ bướm",
+  "c087": "Ống hút",
+  "c088": "Vòi tưới",
+  "c089": "Cọc giao thông",
+  "c090": "Nhãn \"Bạn đang ở đây\"",
+  "c091": "Vợt bướm",
+  "c092": "Muối tắm",
+  "c093": "Viên bi",
+  "c094": "Nút bồn tắm",
+  "c095": "Tuýp keo",
+  "c096": "Quả bóng nảy",
+  "c097": "Con diều giấy",
+  "c098": "Biển một chiều",
+  "c099": "Phiếu gửi đồ",
+  "c100": "Chìa khóa tàu"
+ },
+ "hieu_ung": {
+  "densk": "Đèn sân khấu",
+  "notnhac": "Nốt nhạc bay",
+  "timbay": "Tim bay",
+  "phongto": "Vòng phóng to",
+  "thunho": "Vòng thu nhỏ",
+  "bongthoai": "Bong bóng lời nói",
+  "dauhoi": "Dấu hỏi bật ra",
+  "buichay": "Bụi chạy",
+  "tocdo": "Vệt tốc độ",
+  "sodongho": "Số đồng hồ bay",
+  "mohoi": "Giọt mồ hôi",
+  "songnuoc": "Sóng nước",
+  "mua": "Mưa rào",
+  "muachanh": "Mưa nước chanh",
+  "bongbong": "Bong bóng xà phòng",
+  "cauvongfx": "Dải cầu vồng",
+  "cuoi": "Tiếng cười HA HA",
+  "giaybay": "Giấy bay",
+  "gio": "Cuộn gió",
+  "amthanh": "Vòng âm thanh",
+  "mayfx": "Mây cuộn",
+  "daylen": "Dây len",
+  "phaogiay": "Pháo giấy",
+  "giotnuoc": "Giọt nước tung",
+  "moccay": "Mầm cây mọc",
+  "rung": "Nét rung",
+  "dobay": "Đồ đạc bay",
+  "nangchoi": "Nắng chói",
+  "bongtoi": "Bóng tối tràn",
+  "tuyetlen": "Tuyết rơi",
+  "sonban": "Sơn bắn",
+  "set": "Tia sét",
+  "suong": "Sương cuộn",
+  "laroi": "Lá rơi",
+  "banggia": "Băng giá",
+  "saoroi": "Sao rơi",
+  "botcafe": "Bọt cà phê",
+  "congdich": "Cổng xoáy",
+  "zzz": "Chữ Z ngủ",
+  "longvu": "Lông vũ",
+  "muabanh": "Mưa bánh mì",
+  "banhquy": "Bánh quy rơi",
+  "hoinuoc": "Hơi nước",
+  "misoi": "Sợi mì",
+  "dongxu": "Đồng xu",
+  "chubay": "Chữ cái bay",
+  "maybaygiay": "Máy bay giấy",
+  "songwifi": "Vạch sóng",
+  "nhanban": "Nhân bản",
+  "vongtai": "Vòng chờ tải",
+  "emojimo": "Mặt cười trong mơ",
+  "vetsao": "Vệt sao chổi"
+ },
+ "dong_tac": {
+  "dt01": "Đứng thở",
+  "dt02": "Đi bộ",
+  "dt03": "Chạy",
+  "dt04": "Chạy lùi",
+  "dt05": "Nhảy mừng",
+  "dt06": "Ngã ngửa",
+  "dt07": "Trượt chân",
+  "dt08": "Leo thang",
+  "dt09": "Trèo tường",
+  "dt10": "Bơi",
+  "dt11": "Bay vẫy tay",
+  "dt12": "Rơi tự do",
+  "dt13": "Kéo dây",
+  "dt14": "Đẩy vật nặng",
+  "dt15": "Vác cờ lê",
+  "dt16": "Siết ốc",
+  "dt17": "Gõ búa",
+  "dt18": "Sơn tường",
+  "dt19": "Chỉ tay nảy ý",
+  "dt20": "Gãi đầu",
+  "dt21": "Ôm đầu hoảng",
+  "dt22": "Chống nạnh tự đắc",
+  "dt23": "Khoanh tay nghi ngờ",
+  "dt24": "Nhún vai",
+  "dt25": "Vẫy chào",
+  "dt26": "Vỗ tay",
+  "dt27": "Cúi chào",
+  "dt28": "Thì thầm",
+  "dt29": "La lớn",
+  "dt30": "Cười lăn",
+  "dt31": "Khóc ròng",
+  "dt32": "Hắt hơi",
+  "dt33": "Nấc cụt",
+  "dt34": "Ngáp",
+  "dt35": "Ngủ gật",
+  "dt36": "Ăn",
+  "dt37": "Uống",
+  "dt38": "Thổi",
+  "dt39": "Cưỡi vật",
+  "dt40": "Nhảy conga",
+  "dt41": "Nhảy máy",
+  "dt42": "Nâng tạ",
+  "dt43": "Chèo thuyền",
+  "dt44": "Đọc sách",
+  "dt45": "Viết",
+  "dt46": "Trốn sau đồ",
+  "dt47": "Bắt tay",
+  "dt48": "Ôm Gulp"
+ },
+ "gulp": {
+  "gu01": "Ngậm mỏ",
+  "gu02": "Há túi khoe đồ",
+  "gu03": "Nuốt ực",
+  "gu04": "Nhả đồ ra",
+  "gu05": "Vỗ cánh chạy",
+  "gu06": "Liếc xéo",
+  "gu07": "Ngủ đứng",
+  "gu08": "Phồng túi"
+ },
+ "net_mat": {
+  "nm01": "Vui",
+  "nm02": "Hoảng",
+  "nm03": "Nghi ngờ",
+  "nm04": "Tự đắc",
+  "nm05": "Buồn",
+  "nm06": "Giận",
+  "nm07": "Ngơ ngác",
+  "nm08": "Buồn ngủ",
+  "nm09": "Ngại",
+  "nm10": "Đau",
+  "nm11": "Mê mẩn",
+  "nm12": "Cười lớn",
+  "nm13": "Mếu",
+  "nm14": "Căng thẳng",
+  "nm15": "Nháy mắt",
+  "nm16": "Kinh ngạc"
+ },
+ "nhac": {
+  "nhac01": "Otto vào việc",
+  "nhac02": "Ý tưởng lóe lên",
+  "nhac03": "Rắc rối lớn dần",
+  "nhac04": "Cả phố loạn lên",
+  "nhac05": "Chạy đua",
+  "nhac06": "Trên mây",
+  "nhac07": "Đêm trăng",
+  "nhac08": "Bến cảng",
+  "nhac09": "Đồng quê",
+  "nhac10": "Văn phòng buồn ngủ",
+  "nhac11": "Tiệm bánh sớm mai",
+  "nhac12": "Vũ trụ",
+  "nhac13": "Mùa đông",
+  "nhac14": "Giấc mơ",
+  "nhac15": "Hội chợ",
+  "nhac16": "Rock xe hơi",
+  "nhac17": "Opera tủ lạnh",
+  "nhac18": "Conga",
+  "nhac19": "Nhạc đồng hồ",
+  "nhac20": "Khoảng lặng",
+  "nhac21": "Mừng nhỏ",
+  "nhac22": "Lời cuối",
+  "nhac23": "Lén lút của Gulp",
+  "nhac24": "Mời đăng ký"
+ },
+ "tieng": {
+  "sfx01": "Búng tay",
+  "sfx02": "Cửa kẽo kẹt",
+  "sfx03": "Chuông cửa",
+  "sfx04": "Chuông bàn",
+  "sfx05": "Chuông xe đạp",
+  "sfx06": "Còi xe",
+  "sfx07": "Còi tàu",
+  "sfx08": "Tiếng DONG",
+  "sfx09": "Tích tắc",
+  "sfx10": "Chuông báo thức",
+  "sfx11": "Gà gáy",
+  "sfx12": "Ngỗng trời",
+  "sfx13": "Hải âu",
+  "sfx14": "Cừu kêu",
+  "sfx15": "Vịt kêu",
+  "sfx16": "Chó sủa",
+  "sfx17": "Sóng biển",
+  "sfx18": "Gió thổi",
+  "sfx19": "Mưa rơi",
+  "sfx20": "Sấm nhỏ",
+  "sfx21": "Lửa trại",
+  "sfx22": "Nước chảy",
+  "sfx23": "Nước nhỏ giọt",
+  "sfx24": "Bong bóng vỡ",
+  "sfx25": "Phồng bóng",
+  "sfx26": "Xì hơi",
+  "sfx27": "Bịch",
+  "sfx28": "Rầm",
+  "sfx29": "Loảng xoảng",
+  "sfx30": "Boing",
+  "sfx31": "Vèo",
+  "sfx32": "Trượt dài",
+  "sfx33": "Lò xo",
+  "sfx34": "Siết ốc",
+  "sfx35": "Gõ búa",
+  "sfx36": "Cưa gỗ",
+  "sfx37": "Máy khoan đồ chơi",
+  "sfx38": "Máy in",
+  "sfx39": "Gõ phím",
+  "sfx40": "Thang máy ting",
+  "sfx41": "Máy giặt",
+  "sfx42": "Máy pha cà phê",
+  "sfx43": "Bếp xèo",
+  "sfx44": "Nhai rộp",
+  "sfx45": "Uống ực",
+  "sfx46": "Nuốt ực của Gulp",
+  "sfx47": "Bồ nông vỗ cánh",
+  "sfx48": "Ngáy",
+  "sfx49": "Ngáp",
+  "sfx50": "Hắt hơi",
+  "sfx51": "Nấc cụt",
+  "sfx52": "Vỗ tay đám đông",
+  "sfx53": "Cười đám đông",
+  "sfx54": "Ồ đám đông",
+  "sfx55": "Đá lạo xạo",
+  "sfx56": "Chân chạy",
+  "sfx57": "Lật giấy",
+  "sfx58": "Xé giấy",
+  "sfx59": "Phép màu lấp lánh",
+  "sfx60": "Tiếng rè điện"
+ }
+}

@@ -5,3 +5,5 @@ thu/mieng.json
 *.mp4
 __pycache__/
 tap
+node_modules
+otto/ra/
