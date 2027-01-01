@@ -4,7 +4,7 @@
 - Thu Hà mẫu B "Tí Hon" là chính; A và C chỉ là dạng biến hình. Chủ kênh có thể đổi, khi đó chỉ sửa `thuHa()` trong `kho/nguoi.js`.
 - Không đưa tên người dẫn hay tên giọng vào chữ TTS đọc. Không mở đầu bằng "Xin chào, tôi là…".
 - Không thêm nhân vật, logo, vũ khí của hãng khác. Không máu me. Tiếng bắn nghe như đồ chơi.
-- Không commit kịch bản, giọng đã thu, phim, khóa chạy. Repo đang công khai.
+- Không commit kịch bản, giọng đã thu, phim, khóa chạy. Repo đang công khai. Ngoại lệ chủ kênh duyệt ngày 02/01/2027: 100 kịch bản Otto và bảng Excel nằm ở `otto/kich-ban/` và `otto/ke-hoach/`.
 - Âm thanh chưa có người nghe duyệt thì giữ `OWNER_REVIEW`, không ghi "đạt".
 - Không đăng video khi chủ kênh chưa duyệt.
 
@@ -38,4 +38,4 @@
 Chữ nằm trong x 60–900, y 200–1530 của khổ 1080×1920. Phụ đề mặc định y 1290, cảnh toàn thân nên để y 1500.
 
 ## Otto
-Phim của Otto dùng bộ riêng trong `otto/`, đọc `otto/README.md` trước. Luật không commit kịch bản, giọng, phim áp dụng như trên.
+Phim của Otto dùng bộ riêng trong `otto/`, đọc `otto/README.md` trước. Kịch bản ở `otto/kich-ban/` được phép để công khai; giọng thu và phim thì không. **Chưa làm video cho tới khi chủ kênh ra lệnh.**

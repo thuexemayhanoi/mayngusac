@@ -22,6 +22,9 @@ Tên tiếng Việt của mọi mã nằm ở `ten.json`. Ảnh xem trước n�
 - Hiệu ứng và động tác tính theo giây, nên render khung nào trước cũng ra đúng hình.
 - Mỗi nơi quay trả về `{may, nhin, goc, den}`. Nhân vật diễn trong khoảng x −1,6 đến 1,6, z −0,5 đến 2, khung 9:16.
 
+## Kịch bản
+`kich-ban/` có đủ 100 tập, `ke-hoach/` có bảng Excel. Đọc [`kich-ban/README.md`](kich-ban/README.md) trước khi dựng.
+
 ## Xem nhanh
 Cần `three` bản 0.170 ở `otto/node_modules/three`, Playwright và font Comic Relief (OFL).
 
@@ -34,7 +37,8 @@ python3 am/nhac_otto.py 1 ; python3 am/tieng_otto.py 1     # làm lại âm than
 ```
 
 ## Luật
-- Không để danh sách tập, kịch bản, giọng thu hay phim ở đây khi repo còn công khai.
+- Không để giọng thu hay phim ở đây khi repo còn công khai. Kịch bản và bảng Excel được chủ kênh cho phép ngày 02/01/2027.
+- Chưa làm video cho tới khi chủ kênh ra lệnh.
 - Không đưa tên người dẫn hay tên giọng vào chữ TTS đọc.
 - Cách sửa đồ trong phim luôn vô lý, không dạy sửa điện, ga, phanh thật.
 - Không đăng video khi chủ kênh chưa duyệt.

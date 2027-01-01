@@ -1,0 +1,386 @@
+{
+ "ghi_chu": "Giọng Kokoro đề xuất cho từng nhãn: giọng, nhân tốc độ, đổi cao độ (nửa cung). Chưa nghe duyệt. Không bao giờ đưa tên giọng hay tên người kể vào chữ máy đọc.",
+ "trang_thai": "OWNER_REVIEW",
+ "giong": {
+  "N": {
+   "giong": "am_puck",
+   "toc_do": 1,
+   "cao_do": 0
+  },
+  "O": {
+   "giong": "am_puck",
+   "toc_do": 1.03,
+   "cao_do": 0
+  },
+  "H": {
+   "giong": "af_nicole",
+   "toc_do": 1,
+   "cao_do": 3
+  },
+  "ALL": {
+   "giong": "nhóm: am_fenrir+af_bella+bm_daniel",
+   "toc_do": 1,
+   "cao_do": 0
+  },
+  "MAYOR": {
+   "giong": "af_sarah",
+   "toc_do": 1,
+   "cao_do": 0
+  },
+  "CRUMB": {
+   "giong": "bm_george",
+   "toc_do": 0.95,
+   "cao_do": -1
+  },
+  "PENNY": {
+   "giong": "af_jessica",
+   "toc_do": 1.05,
+   "cao_do": 0
+  },
+  "HUSH": {
+   "giong": "bf_isabella",
+   "toc_do": 0.92,
+   "cao_do": 0
+  },
+  "TOCK": {
+   "giong": "bm_lewis",
+   "toc_do": 0.72,
+   "cao_do": -1
+  },
+  "GALE": {
+   "giong": "af_nova",
+   "toc_do": 1.08,
+   "cao_do": 0
+  },
+  "DOTTIE": {
+   "giong": "af_alloy",
+   "toc_do": 1,
+   "cao_do": -3
+  },
+  "QUILL": {
+   "giong": "bm_daniel",
+   "toc_do": 0.97,
+   "cao_do": 0
+  },
+  "SNIP": {
+   "giong": "am_eric",
+   "toc_do": 1.03,
+   "cao_do": 0
+  },
+  "NONNA": {
+   "giong": "bf_emma",
+   "toc_do": 1,
+   "cao_do": -2
+  },
+  "SUNNY": {
+   "giong": "af_bella",
+   "toc_do": 1.06,
+   "cao_do": 0
+  },
+  "STAPLETON": {
+   "giong": "bm_daniel",
+   "toc_do": 0.95,
+   "cao_do": -2
+  },
+  "FERN": {
+   "giong": "af_heart",
+   "toc_do": 1,
+   "cao_do": 0
+  },
+  "MILO": {
+   "giong": "am_liam",
+   "toc_do": 1.05,
+   "cao_do": 1
+  },
+  "PIXEL": {
+   "giong": "af_sky",
+   "toc_do": 1.05,
+   "cao_do": 2
+  },
+  "BARNACLE": {
+   "giong": "am_onyx",
+   "toc_do": 1,
+   "cao_do": -3
+  },
+  "BESS": {
+   "giong": "bf_alice",
+   "toc_do": 1,
+   "cao_do": -1
+  },
+  "NOVA": {
+   "giong": "bf_lily",
+   "toc_do": 1.06,
+   "cao_do": 0
+  },
+  "DABS": {
+   "giong": "bm_fable",
+   "toc_do": 1.03,
+   "cao_do": 0
+  },
+  "RIFF": {
+   "giong": "am_echo",
+   "toc_do": 1.02,
+   "cao_do": 0
+  },
+  "VIBRATO": {
+   "giong": "bf_isabella",
+   "toc_do": 1,
+   "cao_do": 1
+  },
+  "CHUFF": {
+   "giong": "bm_george",
+   "toc_do": 1.06,
+   "cao_do": 1
+  },
+  "PARASOL": {
+   "giong": "bf_alice",
+   "toc_do": 0.97,
+   "cao_do": 1
+  },
+  "FURROW": {
+   "giong": "am_michael",
+   "toc_do": 0.95,
+   "cao_do": -2
+  },
+  "WOOLMA": {
+   "giong": "af_river",
+   "toc_do": 1.03,
+   "cao_do": 0
+  },
+  "MOSS": {
+   "giong": "bm_lewis",
+   "toc_do": 0.93,
+   "cao_do": 0
+  },
+  "COACH": {
+   "giong": "am_onyx",
+   "toc_do": 1.1,
+   "cao_do": 0
+  },
+  "HICCUP": {
+   "giong": "am_adam",
+   "toc_do": 1,
+   "cao_do": 0
+  },
+  "WHISTLE": {
+   "giong": "am_michael",
+   "toc_do": 1.05,
+   "cao_do": 0
+  },
+  "HYDRANT": {
+   "giong": "am_fenrir",
+   "toc_do": 1.03,
+   "cao_do": -2
+  },
+  "FLASH": {
+   "giong": "am_eric",
+   "toc_do": 1.15,
+   "cao_do": 2
+  },
+  "WHIRLY": {
+   "giong": "bm_fable",
+   "toc_do": 1.05,
+   "cao_do": -1
+  },
+  "SUDS": {
+   "giong": "af_kore",
+   "toc_do": 0.96,
+   "cao_do": -2
+  },
+  "MISLAID": {
+   "giong": "bm_lewis",
+   "toc_do": 0.96,
+   "cao_do": 2
+  },
+  "GRUMBLETON": {
+   "giong": "am_fenrir",
+   "toc_do": 1.02,
+   "cao_do": -3
+  },
+  "ZIP": {
+   "giong": "am_liam",
+   "toc_do": 1.1,
+   "cao_do": 5
+  },
+  "ZAP": {
+   "giong": "am_liam",
+   "toc_do": 1.1,
+   "cao_do": 4
+  },
+  "DOT": {
+   "giong": "af_sky",
+   "toc_do": 1,
+   "cao_do": 4
+  },
+  "PURL": {
+   "giong": "bf_emma",
+   "toc_do": 0.88,
+   "cao_do": 0
+  },
+  "KAI": {
+   "giong": "am_echo",
+   "toc_do": 1.05,
+   "cao_do": 1
+  },
+  "DASH": {
+   "giong": "am_liam",
+   "toc_do": 1.1,
+   "cao_do": 0
+  },
+  "BRENDA": {
+   "giong": "af_kore",
+   "toc_do": 1.02,
+   "cao_do": 0
+  },
+  "ACE": {
+   "giong": "af_river",
+   "toc_do": 1.08,
+   "cao_do": 1
+  },
+  "MAPLE": {
+   "giong": "af_aoede",
+   "toc_do": 1.05,
+   "cao_do": 2
+  },
+  "STATIC": {
+   "giong": "am_adam",
+   "toc_do": 1.1,
+   "cao_do": 0
+  },
+  "VELVET": {
+   "giong": "bf_lily",
+   "toc_do": 0.97,
+   "cao_do": -1
+  },
+  "YAWNSWORTH": {
+   "giong": "bm_daniel",
+   "toc_do": 0.85,
+   "cao_do": 0
+  },
+  "GLITCH": {
+   "giong": "am_echo",
+   "toc_do": 1,
+   "cao_do": 3
+  },
+  "SHOPKEEP": {
+   "giong": "af_kore",
+   "toc_do": 1,
+   "cao_do": 1
+  },
+  "ZORBL": {
+   "giong": "am_adam",
+   "toc_do": 1,
+   "cao_do": 5
+  },
+  "BLORPA": {
+   "giong": "af_alloy",
+   "toc_do": 1,
+   "cao_do": 4
+  },
+  "LUNA": {
+   "giong": "af_aoede",
+   "toc_do": 0.95,
+   "cao_do": 0
+  },
+  "SOL": {
+   "giong": "am_santa",
+   "toc_do": 0.95,
+   "cao_do": 0
+  },
+  "NIMBUS": {
+   "giong": "af_sky",
+   "toc_do": 1.05,
+   "cao_do": 6
+  },
+  "BOOMER": {
+   "giong": "am_onyx",
+   "toc_do": 0.95,
+   "cao_do": -5
+  },
+  "VOLCANO": {
+   "giong": "am_onyx",
+   "toc_do": 0.88,
+   "cao_do": -6
+  },
+  "CHILLBERT": {
+   "giong": "bm_fable",
+   "toc_do": 0.93,
+   "cao_do": 2
+  },
+  "GROWL": {
+   "giong": "am_fenrir",
+   "toc_do": 0.9,
+   "cao_do": -7
+  },
+  "MONDAY": {
+   "giong": "am_michael",
+   "toc_do": 0.9,
+   "cao_do": -3
+  },
+  "ARGYLE": {
+   "giong": "bm_george",
+   "toc_do": 1,
+   "cao_do": 3
+  },
+  "YOLKO": {
+   "giong": "am_santa",
+   "toc_do": 1.08,
+   "cao_do": 3
+  },
+  "CRISP": {
+   "giong": "am_eric",
+   "toc_do": 1.1,
+   "cao_do": -1
+  },
+  "JAM": {
+   "giong": "af_nicole",
+   "toc_do": 1.05,
+   "cao_do": 0
+  },
+  "LEAFY": {
+   "giong": "af_nicole",
+   "toc_do": 0.88,
+   "cao_do": -1
+  },
+  "BRRRING": {
+   "giong": "am_puck",
+   "toc_do": 1.05,
+   "cao_do": 5
+  },
+  "BRONZE": {
+   "giong": "bm_lewis",
+   "toc_do": 0.95,
+   "cao_do": -3
+  },
+  "SHEEP": {
+   "giong": "am_adam",
+   "toc_do": 0.95,
+   "cao_do": 2
+  },
+  "PENGUIN": {
+   "giong": "bm_daniel",
+   "toc_do": 0.95,
+   "cao_do": 4
+  },
+  "SEAGULL": {
+   "giong": "am_eric",
+   "toc_do": 1.05,
+   "cao_do": 4
+  },
+  "YESTERDAY": {
+   "giong": "am_puck",
+   "toc_do": 1,
+   "cao_do": 1
+  },
+  "ANOTHER": {
+   "giong": "am_puck",
+   "toc_do": 1,
+   "cao_do": -1
+  },
+  "GUONG": {
+   "giong": "am_puck",
+   "toc_do": 1.08,
+   "cao_do": 1
+  }
+ }
+}
