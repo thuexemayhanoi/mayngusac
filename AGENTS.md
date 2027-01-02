@@ -38,4 +38,4 @@
 Chữ nằm trong x 60–900, y 200–1530 của khổ 1080×1920. Phụ đề mặc định y 1290, cảnh toàn thân nên để y 1500.
 
 ## Otto
-Phim của Otto dùng bộ riêng trong `otto/`, đọc `otto/README.md` trước. Kịch bản ở `otto/kich-ban/` được phép để công khai; giọng thu và phim thì không. **Chưa làm video cho tới khi chủ kênh ra lệnh.**
+Phim của Otto dùng bộ riêng trong `otto/`, đọc `otto/README.md` trước. Kịch bản ở `otto/kich-ban/` được phép để công khai; bộ SEO (SRT, JPG, JSON) ở `otto/seo/` cũng vậy; giọng thu và phim thì không. Chủ kênh ra lệnh làm 100 video ngày 02/01/2027, chưa ra lệnh đăng.

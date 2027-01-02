@@ -39,5 +39,5 @@ Cả 521 món đã dựng xong ngày 31/12/2026. Hình: đã xem từng bảng (
 ## Quy tắc
 - Vũ khí và nhân vật là thiết kế riêng, không dùng tên, nhân vật, logo hay tạo hình của hãng khác.
 - Không máu me, không cảnh nóng, không hướng dẫn chế tạo hay dùng vũ khí thật.
-- Không để kịch bản chi tiết, phim hoặc khóa chạy trong repo này khi repo còn ở chế độ công khai. Ngoại lệ chủ kênh duyệt ngày 02/01/2027: 100 kịch bản Otto và bảng Excel nằm ở `otto/kich-ban/` và `otto/ke-hoach/`.
+- Không để kịch bản chi tiết, phim hoặc khóa chạy trong repo này khi repo còn ở chế độ công khai. Ngoại lệ chủ kênh duyệt ngày 02/01/2027: 100 kịch bản Otto, bảng Excel và bộ SEO nằm ở `otto/kich-ban/`, `otto/ke-hoach/` và `otto/seo/`.
 - Mỗi tập đổi bối cảnh, đối thủ và kiểu cú lật để không lặp khuôn.

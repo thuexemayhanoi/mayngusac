@@ -38,7 +38,7 @@ python3 am/nhac_otto.py 1 ; python3 am/tieng_otto.py 1     # làm lại âm than
 
 ## Luật
 - Không để giọng thu hay phim ở đây khi repo còn công khai. Kịch bản và bảng Excel được chủ kênh cho phép ngày 02/01/2027.
-- Chưa làm video cho tới khi chủ kênh ra lệnh.
+- Chủ kênh ra lệnh làm đủ 100 video ngày 02/01/2027. Phim gửi riêng cho chủ kênh, không để trong repo. Phụ đề, ảnh bìa và JSON SEO nằm ở [`seo/`](seo/README.md).
 - Không đưa tên người dẫn hay tên giọng vào chữ TTS đọc.
 - Cách sửa đồ trong phim luôn vô lý, không dạy sửa điện, ga, phanh thật.
 - Không đăng video khi chủ kênh chưa duyệt.
